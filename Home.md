@@ -9,7 +9,7 @@
 3. currentListeners Array 监听函数的数组（通过subscribe绑定）
 
 ## Returns
-Store Object 保存了应用所有 state 的对象。改变 state 的惟一方法是 dispatch action。你也可以 subscribe 监听 state 的变化，然后更新UI。包含函数：
+Store Object 保存了应用所有 state 的对象。改变 state 的惟一方法是 dispatch action。包含函数：
 - getState:  获取currentState
 - subscribe: 绑定监听函数，push进currentListeners
 - dispatch:  action触发函数，调用reducer和监听函数
