@@ -14,3 +14,13 @@ Store Object 保存了应用所有 state 的对象。改变 state 的惟一方�
 - subscribe: 绑定监听函数，push进currentListeners
 - dispatch:  action触发函数，调用reducer和监听函数
 
+
+## redux
+- createStore
+- applyMiddleware
+- compose
+## react-redux
+- Provider
+- Connect
+## redux-thunk
+- thunk
