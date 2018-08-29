@@ -21,6 +21,6 @@ Store Object 保存了应用所有 state 的对象。改变 state 的惟一方�
 - compose
 ## react-redux
 - Provider
-- Connect
+- connect
 ## redux-thunk
 - thunk
